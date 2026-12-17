@@ -2,13 +2,13 @@
 
 Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jefe. Se juega solo o en coop con un amigo.
 
-## ⬇️ Descargar (siempre la última versión)
+## ⬇️ Descargar (siempre la última versión · 0.6.0)
 
 | Tu computador | Descarga |
 |---|---|
-| 🪟 **Windows** | [VeamosComoSuena-Windows.zip](https://github.com/maxximusjn-cyber/veamos-como-suena-descargas/releases/latest/download/VeamosComoSuena-Windows.zip) |
-| 🍎 **Mac** | [VeamosComoSuena-Mac.zip](https://github.com/maxximusjn-cyber/veamos-como-suena-descargas/releases/latest/download/VeamosComoSuena-Mac.zip) |
-| 🐧 **Linux** | [VeamosComoSuena-Linux.zip](https://github.com/maxximusjn-cyber/veamos-como-suena-descargas/releases/latest/download/VeamosComoSuena-Linux.zip) |
+| 🪟 **Windows** | [VeamosComoSuena-Windows.zip](https://github.com/maxximusjn-cyber/veamos-como-suena-descargas/raw/main/descargas/VeamosComoSuena-Windows.zip) |
+| 🍎 **Mac** | [VeamosComoSuena-Mac.zip](https://github.com/maxximusjn-cyber/veamos-como-suena-descargas/raw/main/descargas/VeamosComoSuena-Mac.zip) |
+| 🐧 **Linux** | [VeamosComoSuena-Linux.zip](https://github.com/maxximusjn-cyber/veamos-como-suena-descargas/raw/main/descargas/VeamosComoSuena-Linux.zip) |
 
 ## ▶️ Cómo abrirlo
 
@@ -37,4 +37,4 @@ Vuelve a bajar el juego desde esta misma página: siempre trae la última versi�
 ## 🔒 Seguridad
 
 - El juego no se conecta a internet por su cuenta. Solo usa la red cuando juegas coop (UDP, puerto 24680, directo entre los dos PC).
-- Cada versión publica las sumas SHA-256 de los zips (`SHA256SUMS.txt`), para comprobar que el archivo no fue alterado.
+- Las sumas SHA-256 de los zips están en [`descargas/SHA256SUMS.txt`](descargas/SHA256SUMS.txt), para comprobar que el archivo no fue alterado.

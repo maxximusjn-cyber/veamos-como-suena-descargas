@@ -2,7 +2,7 @@
 
 Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jefe. Se juega solo o en coop con un amigo.
 
-## ⬇️ Descargar (siempre la última versión · 0.6.0)
+## ⬇️ Descargar (siempre la última versión · 0.6.1)
 
 | Tu computador | Descarga |
 |---|---|

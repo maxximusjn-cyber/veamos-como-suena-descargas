@@ -15,9 +15,12 @@ Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jef
 - **Windows:** descomprime el zip y abre `VeamosComoSuena.exe`.
   Si sale «Windows protegió su PC», haz clic en **Más información** y luego en **Ejecutar de todas formas**.
   (Sale porque el juego todavía no tiene la firma de pago de Microsoft, no porque tenga algo malo).
-- **Mac:** descomprime el zip y arrastra **Veamos cómo suena** a Aplicaciones.
-  La primera vez: **clic derecho sobre el juego → Abrir → Abrir**.
-  Si igual no deja: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**.
+- **Mac:** descomprime el zip y arrastra **Veamos cómo suena** a **Aplicaciones**.
+  Como el juego aún no tiene la firma de pago de Apple, macOS dice que está «dañado». **No lo está**: solo hay que decirle a tu Mac que confías en él, una sola vez:
+  1. Abre la app **Terminal** (Cmd + Espacio, escribe *Terminal*, Enter).
+  2. Escribe esto, **con un espacio al final y sin apretar Enter**: `xattr -cr `
+  3. **Arrastra** el juego desde Aplicaciones a la ventana de Terminal (se escribe solo su ubicación) y aprieta **Enter**.
+  4. Listo: ábrelo normal con doble clic. Las próximas veces abre directo.
 - **Linux:** descomprime y abre `VeamosComoSuena.x86_64`.
 
 ## 🤝 Jugar con un amigo

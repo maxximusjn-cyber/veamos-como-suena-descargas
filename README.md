@@ -2,7 +2,7 @@
 
 Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jefe. Se juega solo o en coop con un amigo.
 
-## ⬇️ Descargar (siempre la última versión · 0.10.0)
+## ⬇️ Descargar (siempre la última versión · 0.11.0)
 
 | Tu computador | Descarga |
 |---|---|
@@ -26,19 +26,20 @@ Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jef
 ## 🤝 Jugar con un amigo
 
 1. Los dos bajan el juego desde esta página y lo abren.
-2. Uno entra a **Jugar con otro PC → Crear sala**. La sala muestra su IP.
-3. El otro entra a **Jugar con otro PC**, escribe esa IP y le da **Unirse**.
+2. Uno entra a **Coop con amigos (otro PC) → Crear sala**. La sala muestra su IP.
+3. El otro entra a **Coop con amigos (otro PC)**, escribe esa IP y le da **Unirse**.
 
 - **Misma casa (mismo wifi):** funciona tal cual.
 - **Por internet:** lo más fácil y seguro es que los dos instalen [Tailscale](https://tailscale.com) (gratis). El anfitrión le pasa al amigo su IP de Tailscale (empieza con `100.`).
 - Si aparece un aviso del firewall al crear la sala: permitir en **Redes privadas**.
 
-## 🆕 Novedades de la 0.10.0
+## 🆕 Novedades de la 0.11.0
 
-- **Cables del truss como se hace de verdad:** van rectos sobre el tubo, lo que sobra se dobla en zigzag y todo queda encintado. Ya no cuelgan rollos.
-- **La huincha aisladora es tu munición.** Lo que enchufas arriba queda colgando hasta que lo encintas con **X** desde la escalera, y cada vez gastas huincha. Si usas un cable muy largo, gastas más.
-- Dos técnicos del equipo llevan un rollo cada uno (si juegas solo, llevas los dos). A veces hay otro olvidado en la caja de señal.
-- Cada cable del truss que quede sin encintar te baja el pago. En las pegas **difíciles**, si te quedas sin huincha y queda cable suelto, tienes 90 segundos para arreglarlo o se suspende la misión.
+- **Interfaz nueva completa.** Portada (se sube el general y se prende el escenario), menú, elección de pega con foto de cada lugar, roles, ajustes por pestañas, sala coop, carga, pausa y boleta de papel con timbre.
+- **Fondos nuevos:** cámara baja, al lado del escenario, en los cinco lugares del juego.
+- **Pantalla de juego más clara:** teclas dibujadas, orden de trabajo con avance, lo que sigue y cuánta huincha te queda.
+- **Sonidos nuevos** de botones (interruptores de equipo), avisos y música del menú en estéreo.
+- El juego recuerda tu **mejor pago** en cada pega.
 - Para jugar coop, **los dos** tienen que bajar esta versión.
 
 ## 🔄 Actualizar
@@ -48,4 +49,5 @@ Vuelve a bajar el juego desde esta misma página: siempre trae la última versi�
 ## 🔒 Seguridad
 
 - El juego no se conecta a internet por su cuenta. Solo usa la red cuando juegas coop (UDP, puerto 24680, directo entre los dos PC).
+- Letra: Barlow, de Jeremy Tribby (licencia SIL Open Font 1.1).
 - Las sumas SHA-256 de los zips están en [`descargas/SHA256SUMS.txt`](descargas/SHA256SUMS.txt), para comprobar que el archivo no fue alterado.

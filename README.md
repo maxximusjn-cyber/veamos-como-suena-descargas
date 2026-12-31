@@ -2,7 +2,7 @@
 
 Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jefe. Se juega solo o en coop con un amigo.
 
-## ⬇️ Descargar (siempre la última versión · 0.9.0)
+## ⬇️ Descargar (siempre la última versión · 0.10.0)
 
 | Tu computador | Descarga |
 |---|---|
@@ -33,14 +33,12 @@ Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jef
 - **Por internet:** lo más fácil y seguro es que los dos instalen [Tailscale](https://tailscale.com) (gratis). El anfitrión le pasa al amigo su IP de Tailscale (empieza con `100.`).
 - Si aparece un aviso del firewall al crear la sala: permitir en **Redes privadas**.
 
-## 🆕 Novedades de la 0.9.0
+## 🆕 Novedades de la 0.10.0
 
-- **El truss de luces trae 3 PAR LED y 2 cabezas móviles.** Cada uno responde en su propio botón SCANNER.
-- **Cada foco tiene su menú**, arriba de la escalera: dirección DMX (1, 17, 33...) y, en las cabezas, modo de **16 o 24 canales**. Llegan sin configurar: ese es el desafío del iluminador.
-- Si dos focos se pisan los canales, se mueven juntos. El menú muestra en rojo quién choca con quién.
-- **Cada partida es distinta:** Don Rigo cambia el pedido. Parlantes en MONO o en L y R, en qué canal va cada micrófono, a qué lado va el stagebox, en qué orden van los focos y qué visual sale al aire.
-- Los parlantes tienen salida **LINK**, para seguir de uno al otro en MONO.
-- Un poco más de tiempo para montar.
+- **Cables del truss como se hace de verdad:** van rectos sobre el tubo, lo que sobra se dobla en zigzag y todo queda encintado. Ya no cuelgan rollos.
+- **La huincha aisladora es tu munición.** Lo que enchufas arriba queda colgando hasta que lo encintas con **X** desde la escalera, y cada vez gastas huincha. Si usas un cable muy largo, gastas más.
+- Dos técnicos del equipo llevan un rollo cada uno (si juegas solo, llevas los dos). A veces hay otro olvidado en la caja de señal.
+- Cada cable del truss que quede sin encintar te baja el pago. En las pegas **difíciles**, si te quedas sin huincha y queda cable suelto, tienes 90 segundos para arreglarlo o se suspende la misión.
 - Para jugar coop, **los dos** tienen que bajar esta versión.
 
 ## 🔄 Actualizar

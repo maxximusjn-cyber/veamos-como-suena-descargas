@@ -2,7 +2,7 @@
 
 Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jefe. Se juega solo o en coop con un amigo.
 
-## ⬇️ Descargar (siempre la última versión · 0.11.0)
+## ⬇️ Descargar (siempre la última versión · 0.12.0)
 
 | Tu computador | Descarga |
 |---|---|
@@ -33,14 +33,22 @@ Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jef
 - **Por internet:** lo más fácil y seguro es que los dos instalen [Tailscale](https://tailscale.com) (gratis). El anfitrión le pasa al amigo su IP de Tailscale (empieza con `100.`).
 - Si aparece un aviso del firewall al crear la sala: permitir en **Redes privadas**.
 
-## 🆕 Novedades de la 0.11.0
+## 🆕 Novedades de la 0.12.0
+
+- **Los técnicos ahora tienen cabeza de conector:** sonido es un **XLR**, iluminación un **DMX de 5 pines** y visuales un **HDMI**. En coop reconoces a cada compañero desde lejos.
+- **Personajes nuevos:** Don Rigo, la banda, los festejados y el público tienen cuerpo, cara y manos de verdad. Caminan, pestañean, hablan, tocan y bailan.
+- **Coop:** ves a tu compañero caminar, agacharse, subir la escalera y llevar los equipos y los cables en las manos.
+- **Eliges tu rol viendo al personaje**, y la sala coop muestra al equipo completo.
+- **Cada micrófono es uno solo:** en la maleta, en el atril, en la mano de alguien o suelto. Quien canta lo saca de su atril con su cable y lo devuelve al final; si nadie lo puso, se queda sin micrófono.
+- Para jugar coop, **los dos** tienen que bajar esta versión.
+
+### De la 0.11.0
 
 - **Interfaz nueva completa.** Portada (se sube el general y se prende el escenario), menú, elección de pega con foto de cada lugar, roles, ajustes por pestañas, sala coop, carga, pausa y boleta de papel con timbre.
 - **Fondos nuevos:** cámara baja, al lado del escenario, en los cinco lugares del juego.
 - **Pantalla de juego más clara:** teclas dibujadas, orden de trabajo con avance, lo que sigue y cuánta huincha te queda.
 - **Sonidos nuevos** de botones (interruptores de equipo), avisos y música del menú en estéreo.
 - El juego recuerda tu **mejor pago** en cada pega.
-- Para jugar coop, **los dos** tienen que bajar esta versión.
 
 ## 🔄 Actualizar
 

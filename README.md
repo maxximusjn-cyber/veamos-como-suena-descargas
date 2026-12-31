@@ -2,7 +2,7 @@
 
 Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jefe. Se juega solo o en coop con un amigo.
 
-## ⬇️ Descargar (siempre la última versión · 0.6.1)
+## ⬇️ Descargar (siempre la última versión · 0.7.0)
 
 | Tu computador | Descarga |
 |---|---|
@@ -32,6 +32,15 @@ Simulador de técnico de eventos: sonido, luces y pantallas, con Don Rigo de jef
 - **Misma casa (mismo wifi):** funciona tal cual.
 - **Por internet:** lo más fácil y seguro es que los dos instalen [Tailscale](https://tailscale.com) (gratis). El anfitrión le pasa al amigo su IP de Tailscale (empieza con `100.`).
 - Si aparece un aviso del firewall al crear la sala: permitir en **Redes privadas**.
+
+## 🆕 Novedades de la 0.7.0
+
+- Luces, sombras y materiales nuevos. La calidad gráfica se ajusta sola a tu computador (o la eliges en Ajustes).
+- Mixer, consola de luces y visuales que se operan de verdad. Los primeros lugares usan consolas **análogas**.
+- Todos los equipos tienen interruptor y un panel trasero donde se enchufa mirando el conector.
+- Cables con largo fijo y peso, amarrados al truss.
+- Fenix con pasador, uña de seguridad y manivela.
+- Para jugar coop, **los dos** tienen que bajar esta versión.
 
 ## 🔄 Actualizar
 
